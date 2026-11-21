@@ -1,6 +1,6 @@
 # SKOLA — Comparte para crecer
 
-SKOLA es una plataforma de aprendizaje colaborativo para jóvenes estudiantes de Lima Metropolitana. Sus miembros enseñan las habilidades que dominan y reciben créditos de tiempo para aprender de otras personas. La experiencia incluye perfiles, intercambios, videollamada P2P, chat, documentos y un modo de simulación para demostraciones.
+SKOLA es una plataforma de aprendizaje colaborativo para jóvenes estudiantes de Lima Metropolitana. Sus miembros enseñan las habilidades que dominan y reciben créditos de tiempo para aprender de otras personas. La experiencia incluye perfiles, intercambios, videollamada directa, chat, documentos y un modo de simulación para demostraciones.
 
 ## Archivos
 
@@ -22,7 +22,7 @@ La aplicación no requiere instalación, compilación ni servidor propio. Los da
 
 ## Uso de la sala
 
-Ambas personas abren el mismo enlace HTTPS, escriben el mismo Código de Sala y seleccionan **Conexión Real P2P**. La primera abre la sala y la segunda se conecta con ese código. Si el aula restringe WebRTC o la red no permite establecer el enlace, cambia a **Modo Simulación** para presentar las funciones de sala, chat y documentos.
+Ambas personas abren el mismo enlace HTTPS, escriben el mismo Código de Sala y seleccionan **Tomar clase en vivo**. La primera abre la sala y la segunda se conecta con ese código. Si el aula restringe WebRTC o la red no permite establecer el enlace, cambia a **Modo Simulación** para presentar las funciones de sala, chat y documentos.
 
 ## Datos de demostración
 
