@@ -15,7 +15,7 @@ La aplicación no requiere instalación, compilación ni servidor propio. Los da
 
 1. Inicia sesión en [github.com](https://github.com) y pulsa **New repository**.
 2. Escribe `skola-web` como nombre, selecciona **Public** y crea el repositorio.
-3. En el repositorio, elige **Add file → Upload files** (o **uploading an existing file**). Arrastra los cuatro archivos de esta carpeta: `index.html`, `styles.css`, `app.js` y `README.md`.
+3. En el repositorio, elige **Add file → Upload files** (o **uploading an existing file**). Arrastra `index.html`, `styles.css`, `app.js`, `README.md`, `logo-skola.webp` y la carpeta `media` completa (con `promo-1.jpg` y `promo-2.jpg`).
 4. Pulsa **Commit changes** para guardar los archivos en la rama `main`.
 5. Abre **Settings → Pages**. En **Build and deployment**, selecciona **Deploy from a branch**, rama **main** y carpeta **/(root)**; pulsa **Save**.
 6. Cuando termine la publicación, abre `https://TU-USUARIO.github.io/skola-web/`. GitHub Pages sirve el sitio con HTTPS.
@@ -27,3 +27,8 @@ Ambas personas abren el mismo enlace HTTPS, escriben el mismo Código de Sala y 
 ## Datos de demostración
 
 Las cuentas y contraseñas se conservan solo en el navegador que las crea; no se envían a un backend. Usa **Mi cuenta → Reiniciar datos demo** para borrar los datos de SKOLA almacenados localmente en ese navegador. Los pagos son simulaciones académicas y no procesan dinero.
+
+
+## Campaña e invitaciones
+
+La sección Campaña muestra los videos de YouTube y las dos piezas gráficas locales en `media/`. El usuario, nombre y enlace oficial de Instagram se editan juntos en `INSTAGRAM_CONFIG`, al inicio de `app.js`. Cada navegador crea un ID local `SKOLA-XXXX`; el enlace de invitación agrega un crédito al compartirlo y una bienvenida con crédito extra al visitante nuevo.
