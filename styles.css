@@ -12,3 +12,5 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}.site-header{position:sticky
 @media(max-width:650px){.instagram-card{align-items:flex-start;flex-direction:column}.instagram-card>.button{width:100%}.video-promo-grid{grid-template-columns:1fr}.short-frame{width:min(72vw,300px)}.promo-image-grid{grid-template-columns:1fr}.quick-profile{font-size:11px}.credit-pill{display:none}}
 
 @media(max-width:900px){.header-tools .credit-pill{display:flex;max-width:145px;white-space:normal;line-height:1.2}.credit-pill small{display:block}}@media(max-width:650px){.header-tools .credit-pill{display:flex;max-width:90px;font-size:9px;padding:5px 7px}.credit-pill small{font-size:8px}.header-tools .button-primary{padding:7px 8px}}
+
+.promo-image img{width:100%;height:auto;max-height:460px;object-fit:contain;border-radius:12px;display:block}
