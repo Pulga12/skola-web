@@ -1,8 +1,8 @@
 // CONFIGURACIÓN DE INSTAGRAM (EDITA AQUÍ EL USUARIO Y ENLACE OFICIAL)
 const INSTAGRAM_CONFIG = {
-  handle: '@skola.pe',
-  name: 'SKOLA Perú · Oficial',
-  url: 'https://www.instagram.com/'
+  handle: '@skolausil',
+  name: 'SKOLA USIL · Oficial',
+  url: 'https://www.instagram.com/skolausil/'
 };
 
 (() => {
